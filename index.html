@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script src="./assets/js/script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Weather Dashboard</h1>
+    <p class="subtitle">Select a city to view the current weather</p>
+
+    <div class="search-area">
+      <label for="city-select">Choose a location:</label>
+      <select id="city-select">
+        <option value="" disabled selected>-- Select a City --</option>
+        <option value="51.51,-0.13">London, UK</option>
+        <option value="40.71,-74.01">New York, USA</option>
+        <option value="35.68,139.69">Tokyo, Japan</option>
+        <option value="-33.87,151.21">Sydney, Australia</option>
+      </select>
+    </div>
+
+    <div id="weather-display" class="weather-card hidden">
+      <div class="weather-header">
+        <h2 id="city-name"></h2>
+        <img id="weather-icon" src="" alt="weather icon">
+      </div>
+      <p id="weather-description" class="description"></p>
+      <div class="weather-details">
+        <div class="detail-item">
+          <span class="label">Temperature</span>
+          <span id="temperature" class="value"></span>
+        </div>
+        <div class="detail-item">
+          <span class="label">Feels Like</span>
+          <span id="feels-like" class="value"></span>
+        </div>
+        <div class="detail-item">
+          <span class="label">Humidity</span>
+          <span id="humidity" class="value"></span>
+        </div>
+        <div class="detail-item">
+          <span class="label">Wind Speed</span>
+          <span id="wind-speed" class="value"></span>
+        </div>
+      </div>
+    </div>
+
+    <div id="error-message" class="error hidden"></div>
+    <div id="loading" class="loading hidden">Loading weather data...</div>
+  </div>
+</body>
+</html>
